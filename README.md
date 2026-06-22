@@ -1,16 +1,22 @@
-## Hi there 👋
+# Hi, I'm Syam
+Software Developer passionate about .NET, C#, SQL, and Web Development.
 
-<!--
-**syamjith45/syamjith45** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## Skills
+- C#
+-Python
+- .NET
+- ASP.NET Core
+- SQL Server
+- Git & GitHub
+- HTML, CSS, JavaScript
+-GraphQl
 
-Here are some ideas to get you started:
+## Projects
+### KeraAI Parking System
+A full-stack booking platform built with react and nodeJS.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### LeetCode Solutions
+Collection of Data Structures and Algorithms solutions in C#.
+
+## Contact
+Email: syamjith0505@gmail.com
